@@ -239,26 +239,6 @@
 
 ---
 
-## 🎓 Education
-
-**B.Tech in Computer Science Engineering** — Swami Keshvanand Institute of Technology (SKIT), Jaipur
-📅 2019 – 2023 · 🏅 **CGPA: 9.2 / 10**
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=guptapreksha&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=guptapreksha&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=guptapreksha&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
----
-
 ## 📫 Connect with Me
 
 - 🌐 **Portfolio:** https://prekshagupta1510.vercel.app
